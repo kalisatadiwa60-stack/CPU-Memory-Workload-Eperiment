@@ -1,0 +1,5 @@
+condition,description,trials,mean_seconds,standard_deviation_seconds,min_seconds,max_seconds,slowdown_percent_vs_baseline
+A_BASELINE,No added background workload,10,0.115698,0.017096,0.108006,0.164145,0.0
+B_CPU,CPU-intensive background workload,10,0.117043,0.006659,0.111498,0.130184,1.16
+C_MEMORY,Memory-copy background workload,10,0.212868,0.005218,0.209957,0.227241,83.99
+D_COMBINED,CPU and memory-copy workloads together,10,0.229851,0.005168,0.224284,0.24078,98.66
